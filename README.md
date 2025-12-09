@@ -1,24 +1,24 @@
 # RIPv2 Mini Assignment
 Harry Minsky, done for Henning Schulzrines CSEE4119 Networks course.
 
-The first four parts can be tested through running [part1_through_4.py], assuming you have a python environment with the mininet package installed. Part 5, which invokes a weight-aware RIP algorithim, is runnable through [part5.py]. A few changes were made to the example [rip.py] file, namely those that support non-1 weights. Note that to accurately test `pingall`, you should use part5.py!
+The first four parts can be tested through running [part1_through_4.py](part1_through_4.py), assuming you have a python environment with the mininet package installed. Part 5, which invokes a weight-aware RIP algorithim, is runnable through [part5.py](part5.py). A few changes were made to the example [rip.py](rip.py) file, namely those that support non-1 weights. Note that to accurately test `pingall`, you should use part5.py!
 
 ## part 1
 I set up links between nodes as per the diagram, and verified that ip addresses of links are accurate within subnets. 
 
-see results in [part1.txt]
+see results in [part1.txt](part1.txt)
 
 ## part 2
-Ran ping from every node to every other node, see results in [part2.txt]. As expected, any ping that was not to a direct neighbor failed
+Ran ping from every node to every other node, see results in [part2.txt](part2.txt). As expected, any ping that was not to a direct neighbor failed
 
 ## part 3
 Brought in the rip.py code from the example provided, set it up on three nodes. Ran tcpdump on a node before starting the rip.py program, and recorded .pcap file (see [part3_u_rip.pcap], [part3_v_rip.pcap], [part3_w_rip.pcap])
 
 ## part 4
-Let rip.py run and checked for each node if they had a path to each other node (using route -n). Minimum hop algorithim. See route tables in [part4.txt]
+Let rip.py run and checked for each node if they had a path to each other node (using route -n). Minimum hop algorithim. See route tables in [part4.txt](part4.txt)
 
 ## part 5
-Let rip.py run with the weights loaded, modified rip.py slightly to account for greater-than-1 weights. See route tables in [part5.txt]
+Let rip.py run with the weights loaded, modified rip.py slightly to account for greater-than-1 weights. See route tables in [part5.txt](part5.txt)
 
 
 # Final Results
