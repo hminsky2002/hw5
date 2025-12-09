@@ -1,0 +1,89 @@
+=== u-w: OK ===
+PING 172.16.13.3 (172.16.13.3) 56(84) bytes of data.
+64 bytes from 172.16.13.3: icmp_seq=1 ttl=64 time=0.084 ms
+
+--- 172.16.13.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.084/0.084/0.084/0.000 ms
+
+
+=== u-x: OK ===
+PING 172.16.14.4 (172.16.14.4) 56(84) bytes of data.
+64 bytes from 172.16.14.4: icmp_seq=1 ttl=64 time=0.083 ms
+
+--- 172.16.14.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.083/0.083/0.083/0.000 ms
+
+
+=== u-v: OK ===
+PING 172.16.12.2 (172.16.12.2) 56(84) bytes of data.
+64 bytes from 172.16.12.2: icmp_seq=1 ttl=64 time=0.071 ms
+
+--- 172.16.12.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.071/0.071/0.071/0.000 ms
+
+
+=== v-x: OK ===
+PING 172.16.24.4 (172.16.24.4) 56(84) bytes of data.
+64 bytes from 172.16.24.4: icmp_seq=1 ttl=64 time=0.051 ms
+
+--- 172.16.24.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.051/0.051/0.051/0.000 ms
+
+
+=== v-w: OK ===
+PING 172.16.23.3 (172.16.23.3) 56(84) bytes of data.
+64 bytes from 172.16.23.3: icmp_seq=1 ttl=64 time=0.034 ms
+
+--- 172.16.23.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.034/0.034/0.034/0.000 ms
+
+
+=== x-w: OK ===
+PING 172.16.34.3 (172.16.34.3) 56(84) bytes of data.
+64 bytes from 172.16.34.3: icmp_seq=1 ttl=64 time=0.045 ms
+
+--- 172.16.34.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.045/0.045/0.045/0.000 ms
+
+
+=== w-y: OK ===
+PING 172.16.35.5 (172.16.35.5) 56(84) bytes of data.
+64 bytes from 172.16.35.5: icmp_seq=1 ttl=64 time=0.314 ms
+
+--- 172.16.35.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.314/0.314/0.314/0.000 ms
+
+
+=== w-z: OK ===
+PING 172.16.36.6 (172.16.36.6) 56(84) bytes of data.
+64 bytes from 172.16.36.6: icmp_seq=1 ttl=64 time=0.037 ms
+
+--- 172.16.36.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.037/0.037/0.037/0.000 ms
+
+
+=== z-y: OK ===
+PING 172.16.56.5 (172.16.56.5) 56(84) bytes of data.
+64 bytes from 172.16.56.5: icmp_seq=1 ttl=64 time=0.459 ms
+
+--- 172.16.56.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.459/0.459/0.459/0.000 ms
+
+
+=== x-y: OK ===
+PING 172.16.45.5 (172.16.45.5) 56(84) bytes of data.
+64 bytes from 172.16.45.5: icmp_seq=1 ttl=64 time=0.035 ms
+
+--- 172.16.45.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.035/0.035/0.035/0.000 ms
+
